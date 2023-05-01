@@ -8,6 +8,9 @@
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
 * modint
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
+* permutation
+  * [AtCoder Beginner Contest 054: C - One-stroke Path](https://atcoder.jp/contests/abc054/submissions/41105696)
+  * [AtCoder Beginner Contest 054: C - One-stroke Path](https://atcoder.jp/contests/abc054/submissions/41105715)
 * run_length
   * [AtCoder Beginner Contest 019: B - 高橋くんと文字列圧縮](https://atcoder.jp/contests/abc019/submissions/41105406)
 * scc_graph
