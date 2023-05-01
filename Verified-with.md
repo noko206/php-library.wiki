@@ -8,6 +8,8 @@
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
 * modint
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
+* run_length
+  * [AtCoder Beginner Contest 019: B - 高橋くんと文字列圧縮](https://atcoder.jp/contests/abc019/submissions/41105406)
 * scc_graph
   * [AtCoder Library Practice Contest: G - SCC](https://atcoder.jp/contests/practice2/submissions/41091567)
 * segment_tree
