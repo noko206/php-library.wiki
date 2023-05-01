@@ -1,2 +1,4 @@
 * scc_graph
   * [AtCoder Library Practice Contest: G - SCC](https://atcoder.jp/contests/practice2/submissions/41091567)
+* union_find
+  * [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
