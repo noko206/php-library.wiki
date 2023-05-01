@@ -1,5 +1,6 @@
 * binary_indexed_tree
   * [AtCoder Library Practice Contest: B - Fenwick Tree](https://atcoder.jp/contests/practice2/submissions/41092238)
+  * [AtCoder Regular Contest 033: C - データ構造](https://atcoder.jp/contests/arc033/submissions/41104417)
 * binary_trie
   * [AtCoder Beginner Contest 231: C - Counting 2](https://atcoder.jp/contests/abc231/submissions/41094759)
   * [AtCoder Beginner Contest 253: C - Max - Min Query](https://atcoder.jp/contests/abc253/submissions/41094675)
