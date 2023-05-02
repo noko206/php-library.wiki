@@ -33,5 +33,7 @@
   * [アルゴリズムと数学　演習問題集: 013 - Divisor Enumeration](https://atcoder.jp/contests/math-and-algorithm/submissions/41112834)
 * is_prime
   * [アルゴリズムと数学　演習問題集: 012 - Primality Test](https://atcoder.jp/contests/math-and-algorithm/submissions/41112785)
+* prime_factorize
+  * [アルゴリズムと数学　演習問題集: 014 - Factorization](https://atcoder.jp/contests/math-and-algorithm/submissions/41113064)
 * primes
   * [アルゴリズムと数学　演習問題集: 011 - Print Prime Numbers](https://atcoder.jp/contests/math-and-algorithm/submissions/41112717)
