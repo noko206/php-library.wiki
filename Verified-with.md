@@ -1,3 +1,5 @@
+# class
+
 * binary_indexed_tree
   * [AtCoder Library Practice Contest: B - Fenwick Tree](https://atcoder.jp/contests/practice2/submissions/41092238)
   * [AtCoder Regular Contest 033: C - データ構造](https://atcoder.jp/contests/arc033/submissions/41104417)
@@ -6,6 +8,9 @@
   * [AtCoder Beginner Contest 253: C - Max - Min Query](https://atcoder.jp/contests/abc253/submissions/41094675)
 * combination
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
+* euclid
+  * [アルゴリズムと数学　演習問題集: 015 - Calculate GCD](https://atcoder.jp/contests/math-and-algorithm/submissions/41112081)
+  * [AtCoder Beginner Contest 148: C - Snack](https://atcoder.jp/contests/abc148/submissions/41112128)
 * modint
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
 * permutation
@@ -19,3 +24,5 @@
   * [AtCoder Library Practice Contest: J - Segment Tree](https://atcoder.jp/contests/practice2/submissions/41092384)
 * union_find
   * [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
+
+# function
