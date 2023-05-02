@@ -6,6 +6,8 @@
 * binary_trie
   * [AtCoder Beginner Contest 231: C - Counting 2](https://atcoder.jp/contests/abc231/submissions/41094759)
   * [AtCoder Beginner Contest 253: C - Max - Min Query](https://atcoder.jp/contests/abc253/submissions/41094675)
+* binary_trie_low_memory
+  * [AtCoder Regular Contest 033: C - データ構造](https://atcoder.jp/contests/arc033/submissions/41112408)
 * combination
   * [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
 * euclid
