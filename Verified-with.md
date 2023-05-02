@@ -28,3 +28,6 @@
   * [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
 
 # function
+
+* primes
+  * [アルゴリズムと数学　演習問題集: 011 - Print Prime Numbers](https://atcoder.jp/contests/math-and-algorithm/submissions/41112717)
