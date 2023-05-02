@@ -29,5 +29,7 @@
 
 # function
 
+* is_prime
+  * [アルゴリズムと数学　演習問題集: 012 - Primality Test](https://atcoder.jp/contests/math-and-algorithm/submissions/41112785)
 * primes
   * [アルゴリズムと数学　演習問題集: 011 - Print Prime Numbers](https://atcoder.jp/contests/math-and-algorithm/submissions/41112717)
