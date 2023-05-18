@@ -29,6 +29,7 @@
   * [AtCoder Library Practice Contest: J - Segment Tree](https://atcoder.jp/contests/practice2/submissions/41092384)
 * union_find
   * [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
+  * [AtCoder Beginner Contest 177: D - Friends](https://atcoder.jp/contests/abc177/submissions/41501325)
 
 # function
 
