@@ -13,7 +13,7 @@
 * euclid
   * [アルゴリズムと数学　演習問題集: 015 - Calculate GCD](https://atcoder.jp/contests/math-and-algorithm/submissions/41112081)
   * [AtCoder Beginner Contest 148: C - Snack](https://atcoder.jp/contests/abc148/submissions/41112128)
-* mo (全部TLEしてるので使い方の参考として…)
+* mo
   * [AtCoder Beginner Contest 293: G - Triple Index](https://atcoder.jp/contests/abc293/submissions/41157930)
   * [AtCoder Beginner Contest 242: G - Range Pairing Query](https://atcoder.jp/contests/abc242/submissions/41500799)
 * modint
@@ -30,6 +30,8 @@
 * union_find
   * [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
   * [AtCoder Beginner Contest 177: D - Friends](https://atcoder.jp/contests/abc177/submissions/41501325)
+
+※mo (Mo's Alrogithm) は全部TLEするので使い方の参考として見てください……。
 
 # function
 
