@@ -13,7 +13,7 @@
 * euclid
   * [アルゴリズムと数学　演習問題集: 015 - Calculate GCD](https://atcoder.jp/contests/math-and-algorithm/submissions/41112081)
   * [AtCoder Beginner Contest 148: C - Snack](https://atcoder.jp/contests/abc148/submissions/41112128)
-* mo
+* mo (全部TLEしてるので使い方の参考として…)
   * [AtCoder Beginner Contest 293: G - Triple Index](https://atcoder.jp/contests/abc293/submissions/41157930)
   * [AtCoder Beginner Contest 242: G - Range Pairing Query](https://atcoder.jp/contests/abc242/submissions/41500799)
 * modint
