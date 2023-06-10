@@ -35,6 +35,8 @@
 
 # function
 
+* compress
+  * [AtCoder Beginner Contest 241（Sponsored by Panasonic）：D - Sequence Query](https://atcoder.jp/contests/abc241/submissions/42117900)
 * divisors
   * [アルゴリズムと数学　演習問題集: 013 - Divisor Enumeration](https://atcoder.jp/contests/math-and-algorithm/submissions/41112834)
 * is_prime
