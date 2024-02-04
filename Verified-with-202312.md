@@ -1,4 +1,8 @@
-# Verified with
+# これは何？
+
+ライブラリの検証用コードをまとめた記事です。
+
+# 検証用コード
 
 ## BinaryIndexedTree
 
