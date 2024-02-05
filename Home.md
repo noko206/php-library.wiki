@@ -1,1 +1,1 @@
-Welcome to the php-library wiki!
+* [検証用コード](https://github.com/noko206/php-library/wiki/Verified-with)
