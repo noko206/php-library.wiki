@@ -6,21 +6,21 @@
 
 ## BinaryIndexedTree
 
-* [AtCoder Library Practice Contest: B - Fenwick Tree](https://atcoder.jp/contests/practice2/submissions/41092238)
-* [AtCoder Regular Contest 033: C - データ構造](https://atcoder.jp/contests/arc033/submissions/41104417)
+* [AtCoder Library Practice Contest: B - Fenwick Tree](https://atcoder.jp/contests/practice2/submissions/50037312)
+* [AtCoder Regular Contest 033: C - データ構造](https://atcoder.jp/contests/arc033/submissions/50037343)
 
 ## BinaryTrie
 
-* [AtCoder Beginner Contest 231: C - Counting 2](https://atcoder.jp/contests/abc231/submissions/41094759)
-* [AtCoder Beginner Contest 253: C - Max - Min Query](https://atcoder.jp/contests/abc253/submissions/41094675)
+* [AtCoder Beginner Contest 231: C - Counting 2](https://atcoder.jp/contests/abc231/submissions/50037366)
+* [AtCoder Beginner Contest 253: C - Max - Min Query](https://atcoder.jp/contests/abc253/submissions/50037393)
 
 ## binomial
 
-* [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/41092488)
+* [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/50037519)
 
 ## compress
 
-* [AtCoder Beginner Contest 241（Sponsored by Panasonic）：D - Sequence Query](https://atcoder.jp/contests/abc241/submissions/42117900)
+* [AtCoder Beginner Contest 241（Sponsored by Panasonic）：D - Sequence Query](https://atcoder.jp/contests/abc241/submissions/50037822)
 
 ## CumulativeSum
 
