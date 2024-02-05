@@ -20,37 +20,59 @@
 
 ## compress
 
-* [AtCoder Beginner Contest 241（Sponsored by Panasonic）：D - Sequence Query](https://atcoder.jp/contests/abc241/submissions/50037822)
+* [AtCoder Beginner Contest 241（Sponsored by Panasonic）：D - Sequence Query](https://atcoder.jp/contests/abc241/submissions/50038386)
 
 ## CumulativeSum
 
+* [A06 - How Many Guests?](https://atcoder.jp/contests/tessoku-book/submissions/50038570)
+
 ## CumlativeSum2d
+
+* [A08 - Two Dimensional Sum](https://atcoder.jp/contests/tessoku-book/submissions/50038763)
 
 ## Doubling
 
+* [A57 - Doubling](https://atcoder.jp/contests/tessoku-book/submissions/50038988)
+
 ## enumDivisors
 
-* [アルゴリズムと数学　演習問題集: 013 - Divisor Enumeration](https://atcoder.jp/contests/math-and-algorithm/submissions/41112834)
+* [アルゴリズムと数学　演習問題集: 013 - Divisor Enumeration](https://atcoder.jp/contests/math-and-algorithm/submissions/50039045)
 
 ## enumPrimes
 
-* [アルゴリズムと数学　演習問題集: 011 - Print Prime Numbers](https://atcoder.jp/contests/math-and-algorithm/submissions/41112717)
+* [アルゴリズムと数学　演習問題集: 011 - Print Prime Numbers](https://atcoder.jp/contests/math-and-algorithm/submissions/50039088)
 
 ## Imos
 
+* [A07 - Event Attendance](https://atcoder.jp/contests/tessoku-book/submissions/50039185)
+
 ## Imos2d
+
+* [A09 - Winter in ALGO Kingdom](https://atcoder.jp/contests/tessoku-book/submissions/50039326)
 
 ## inversionNumber
 
+* [B59 - Number of Inversions](https://atcoder.jp/contests/tessoku-book/submissions/50039525)
+
 ## invMod
+
+* [AtCoder Beginner Contest 021: D - 多重ループ](https://atcoder.jp/contests/abc021/submissions/50037519)
+  * binomialと同じ
 
 ## isPrime
 
-* [アルゴリズムと数学　演習問題集: 012 - Primality Test](https://atcoder.jp/contests/math-and-algorithm/submissions/41112785)
+* [012 - Primality Test](https://atcoder.jp/contests/math-and-algorithm/submissions/50039610)
 
 ## LIS
 
+* [A24 - LIS](https://atcoder.jp/contests/tessoku-book/submissions/50039674)
+
 ## lowerBound
+
+* [B59 - Number of Inversions](https://atcoder.jp/contests/tessoku-book/submissions/50039525)
+  * inversionNumberと同じ
+* [A24 - LIS](https://atcoder.jp/contests/tessoku-book/submissions/50039674)
+  * LISと同じ
 
 ## matrixMul
 
