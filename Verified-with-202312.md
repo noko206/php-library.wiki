@@ -76,43 +76,51 @@
 
 ## matrixMul
 
+* [R - Walk](https://atcoder.jp/contests/dp/submissions/50040234)
+
 ## matrixPow
 
-## Mo
-
-* [AtCoder Beginner Contest 293: G - Triple Index](https://atcoder.jp/contests/abc293/submissions/41157930)
-* [AtCoder Beginner Contest 242: G - Range Pairing Query](https://atcoder.jp/contests/abc242/submissions/41500799)
+* [R - Walk](https://atcoder.jp/contests/dp/submissions/50040234)
+  * matrixPowと同じ
 
 ## nextPermutation
 
-* [AtCoder Beginner Contest 054: C - One-stroke Path](https://atcoder.jp/contests/abc054/submissions/41105696)
-* [AtCoder Beginner Contest 054: C - One-stroke Path](https://atcoder.jp/contests/abc054/submissions/41105715)
+* [AtCoder Beginner Contest 054: C - One-stroke Path](https://atcoder.jp/contests/abc054/submissions/50040388)
 
 ## powMod
 
+* [A29 - Power](https://atcoder.jp/contests/tessoku-book/submissions/50040425)
+
 ## primeFactorize
 
-* [アルゴリズムと数学　演習問題集: 014 - Factorization](https://atcoder.jp/contests/math-and-algorithm/submissions/41113064)
+* [アルゴリズムと数学　演習問題集: 014 - Factorization](https://atcoder.jp/contests/math-and-algorithm/submissions/50040453)
 
 ## Rerooting
 
+* [V - Subtree](https://atcoder.jp/contests/dp/submissions/50040635)
+
 ## RollingHash
+
+* [A56 - String Hash](https://atcoder.jp/contests/tessoku-book/submissions/50040759)
 
 ## runLengthEncode
 
-* [AtCoder Beginner Contest 019: B - 高橋くんと文字列圧縮](https://atcoder.jp/contests/abc019/submissions/41105406)
+* [AtCoder Beginner Contest 019: B - 高橋くんと文字列圧縮](https://atcoder.jp/contests/abc019/submissions/50040913)
 
 ## runLengthDecode
 
+* [AtCoder Beginner Contest 019: B - 高橋くんと文字列圧縮](https://atcoder.jp/contests/abc019/submissions/50040913)
+  * runLengthEncodeと同じ
+
 ## SegmentTree
 
-* [AtCoder Library Practice Contest: J - Segment Tree](https://atcoder.jp/contests/practice2/submissions/41092384)
+* [AtCoder Library Practice Contest: J - Segment Tree](https://atcoder.jp/contests/practice2/submissions/50040964)
 
 ## StronglyConnectedComponents
 
-* [AtCoder Library Practice Contest: G - SCC](https://atcoder.jp/contests/practice2/submissions/41091567)
+* [AtCoder Library Practice Contest: G - SCC](https://atcoder.jp/contests/practice2/submissions/50041018)
 
 ## UnionFind
 
-* [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/41091991)
-* [AtCoder Beginner Contest 177: D - Friends](https://atcoder.jp/contests/abc177/submissions/41501325)
+* [AtCoder Library Practice Contest: A - Disjoint Set Union](https://atcoder.jp/contests/practice2/submissions/50041058)
+* [AtCoder Beginner Contest 177: D - Friends](https://atcoder.jp/contests/abc177/submissions/50041088)
